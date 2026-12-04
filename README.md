@@ -7,5 +7,5 @@ Réservations par WhatsApp (77 671 18 26).
 
 ## Mettre à jour
 - Photos : fichiers `.jpg` à la racine (≈ 1000 px de large), déclarés dans `P`, `order` et `UNITS` en bas de `index.html`.
-- Tarif des chambres climatisées : constante `PRIX` (12 500 F la nuit) dans `index.html`.
-- Vidéos de visite : `visite-*.mp4` (+ image d'aperçu `.jpg`), section « Visite en vidéo ».
+- Tarifs (repris des Réglages de l'app) : champ `price` de chaque logement dans `UNITS` — chambre climatisée 12 500 F, chambre ventilée 10 000 F, duplex 15 000 F, appartement 30 000 F.
+- Vidéos de visite : `visite-*.mp4` (+ image d'aperçu `.jpg`), section « Visite en vidéo » (liste `VIDS`).

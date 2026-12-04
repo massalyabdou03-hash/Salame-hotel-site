@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Salame Hôtel · Chambres, duplex et appartement meublés à Ziguinchor</title>
-<meta name="description" content="Salame Hôtel à Santhiaba, Ziguinchor : 14 chambres, duplex et appartement meublés avec salle de bain privée. Location à la nuitée. Réservation sur WhatsApp au 77 671 18 26.">
+<meta name="description" content="Salame Hôtel à Santhiaba, Ziguinchor : 14 chambres, duplex et appartement meublés avec salle de bain privée. Location à la nuitée dès 10 000 F. Réservation sur WhatsApp au 77 671 18 26.">
 <meta property="og:title" content="Salame Hôtel · Ziguinchor">
 <meta property="og:description" content="14 logements meublés à Santhiaba, Ziguinchor. Réservez sur WhatsApp.">
 <meta property="og:image" content="chambre-bleue.jpg">
@@ -128,7 +128,8 @@ header.solid{background:rgba(14,38,25,.92);backdrop-filter:saturate(1.4) blur(12
 @media(max-width:560px){.perks{grid-template-columns:1fr}.perk{display:grid;grid-template-columns:54px 1fr;gap:4px 16px;padding:20px}.perk i{grid-row:span 2;margin:0}}
 
 /* ---------- Logements ---------- */
-.units{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.units{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:1060px){.units{grid-template-columns:repeat(2,1fr)}}
 .unit{background:#fff;border-radius:26px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:box-shadow .35s,transform .35s}
 .unit:hover{box-shadow:0 30px 60px -30px rgba(18,48,31,.45);transform:translateY(-3px)}
 .car{position:relative;aspect-ratio:5/4;overflow:hidden;background:var(--sand)}
@@ -155,6 +156,19 @@ header.solid{background:rgba(14,38,25,.92);backdrop-filter:saturate(1.4) blur(12
 .u-foot strong{font-family:var(--serif);font-size:1.35rem;color:var(--g8)}
 .u-foot .btn{padding:12px 18px;font-size:.88rem}
 @media(max-width:760px){.units{grid-template-columns:1fr}}
+
+.u-foot .alt{display:block;font-size:.78rem;color:var(--muted);margin-top:2px}
+.u-foot strong small{display:inline;font-family:var(--sans,inherit);font-size:.78rem;letter-spacing:0;text-transform:none;color:var(--muted);font-weight:600}
+
+/* ---------- Visite vidéo ---------- */
+#video{background:var(--sand)}
+.vids{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.vid{margin:0;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.vid video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:var(--g9)}
+.vid figcaption{padding:12px 14px;font-size:.86rem;font-weight:600;color:var(--g8)}
+.vid figcaption span{display:block;font-weight:500;color:var(--muted);font-size:.78rem}
+@media(max-width:900px){.vids{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.vids{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-20px;padding:0 20px 6px;scrollbar-width:none}.vids::-webkit-scrollbar{display:none}.vid{flex:0 0 72%;scroll-snap-align:center}}
 
 /* ---------- Galerie ---------- */
 #galerie{background:var(--g9);color:#fff}
@@ -297,7 +311,7 @@ footer{background:var(--g9);color:rgba(255,255,255,.62);padding:56px 0 calc(100p
       <div><label for="q-arr">Arrivée</label><input type="date" id="q-arr"></div>
       <div><label for="q-dep">Départ</label><input type="date" id="q-dep"></div>
       <div class="q-type"><label for="q-type">Logement</label>
-        <select id="q-type"><option>Chambre</option><option>Duplex</option><option>Appartement</option><option>Peu importe</option></select></div>
+        <select id="q-type"><option>Chambre climatisée</option><option>Chambre ventilée</option><option>Duplex</option><option>Appartement</option><option>Peu importe</option></select></div>
       <button class="btn btn-wa" type="submit"><svg><use href="#wa"/></svg>Disponibilité</button>
     </form>
   </div>
@@ -324,7 +338,7 @@ footer{background:var(--g9);color:rgba(255,255,255,.62);padding:56px 0 calc(100p
       <p class="lead">Au cœur du quartier Santhiaba, Salame Hôtel vous accueille dans des logements entretenus chaque jour avec soin.</p>
       <p class="lead">Touristes, familles en visite, professionnels en mission : on vous reçoit comme à la maison, avec la <em style="font-family:var(--serif);font-size:1.15em;color:var(--g7)">teranga</em> casamançaise.</p>
       <div class="stats">
-        <div class="stat"><b>4</b><span>types de logements</span></div>
+        <div class="stat"><b>14</b><span>logements</span></div>
         <div class="stat"><b>24h</b><span>par nuitée</span></div>
         <div class="stat"><b>7j/7</b><span>accueil</span></div>
       </div>
@@ -356,6 +370,16 @@ footer{background:var(--g9);color:rgba(255,255,255,.62);padding:56px 0 calc(100p
       <p class="lead">Faites glisser les photos de chaque logement pour le découvrir.</p>
     </div>
     <div class="units" id="units"></div>
+  </div>
+</section>
+
+<section id="video">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="eyebrow">Visite en vidéo</span><h2>Entrez <em>dans</em> la chambre</h2></div>
+      <p class="lead">Quelques secondes pour voir nos chambres climatisées comme si vous y étiez.</p>
+    </div>
+    <div class="vids rv" id="vids"></div>
   </div>
 </section>
 
@@ -396,7 +420,7 @@ footer{background:var(--g9);color:rgba(255,255,255,.62);padding:56px 0 calc(100p
         <div class="field"><label for="f-dep">Départ</label><input type="date" id="f-dep"></div>
       </div>
       <div class="row">
-        <div class="field"><label for="f-type">Logement</label><select id="f-type"><option>Chambre</option><option>Duplex</option><option>Appartement</option><option>Peu importe</option></select></div>
+        <div class="field"><label for="f-type">Logement</label><select id="f-type"><option>Chambre climatisée</option><option>Chambre ventilée</option><option>Duplex</option><option>Appartement</option><option>Peu importe</option></select></div>
         <div class="field"><label for="f-pers">Personnes</label><select id="f-pers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5 ou plus</option></select></div>
       </div>
       <div class="field"><label for="f-msg">Message <span style="text-transform:none;letter-spacing:0;font-weight:500;color:var(--muted)">(facultatif)</span></label><textarea id="f-msg" rows="2" placeholder="Heure d'arrivée, demande particulière…"></textarea></div>
@@ -470,24 +494,38 @@ const P = {
   "sejour-tv":["Séjour avec télévision","salon"],
   "coin-bureau":["Coin bureau, TV et climatisation","chambre"],
   "salle-de-bain":["Salle de bain privée avec douche","bain"],
-  "salle-de-bain-2":["Salle de bain carrelée","bain"]
+  "salle-de-bain-2":["Salle de bain carrelée","bain"],
+  "chambre-feuillage-1":["Chambre climatisée — décor fleuri","chambre"],
+  "chambre-feuillage-2":["Chambre climatisée — coin TV","chambre"],
+  "chambre-feuillage-3":["Chambre climatisée — vue d'ensemble","chambre"],
+  "chambre-feuillage-4":["Chambre climatisée — armoire et miroir","chambre"],
+  "chambre-fuchsia-1":["Chambre climatisée — draps fuchsia","chambre"],
+  "chambre-fuchsia-2":["Chambre climatisée — coin bureau","chambre"],
+  "chambre-fuchsia-3":["Chambre climatisée — vue d'ensemble","chambre"],
+  "chambre-nuit-1":["Chambre climatisée — couverture bleue","chambre"],
+  "chambre-nuit-2":["Chambre climatisée — climatisation et TV","chambre"],
+  "chambre-nuit-3":["Chambre climatisée — tableaux d'art","chambre"],
+  "chambre-nuit-4":["Chambre climatisée — lit double","chambre"],
+  "chambre-nuit-5":["Chambre climatisée — vue latérale","chambre"],
+  "duplex-chambre-1":["Duplex — chambre sous plafond en bois","chambre"],
+  "duplex-chambre-2":["Duplex — chambre climatisée","chambre"],
+  "duplex-chambre-3":["Duplex — lit double","chambre"],
+  "duplex-salon-1":["Duplex — salon et cuisine","salon"],
+  "duplex-salon-2":["Duplex — salon avec TV","salon"]
 };
-const order = ["chambre-bleue","salon-cuisine-rouge","chambre-baobab","salle-de-bain","salon-canape","chambre-bois","salon-cuisine-bleu","coin-bureau","chambre-bleue-2","cuisine-tv","salle-de-bain-2","salon-cuisine-rouge-2","sejour-tv"];
+const order = ["chambre-fuchsia-1","duplex-salon-1","chambre-nuit-3","chambre-feuillage-1","duplex-chambre-1","salle-de-bain","chambre-nuit-1","salon-cuisine-bleu","chambre-fuchsia-3","duplex-salon-2","chambre-feuillage-3","chambre-nuit-4","duplex-chambre-2","salon-canape","chambre-bleue","chambre-fuchsia-2","chambre-feuillage-2","cuisine-tv","chambre-nuit-2","duplex-chambre-3","salle-de-bain-2","chambre-baobab","chambre-feuillage-4","salon-cuisine-rouge","chambre-nuit-5","chambre-bois","sejour-tv","coin-bureau","chambre-bleue-2","salon-cuisine-rouge-2"];
 
 /* ---------- Logements ---------- */
 const UNITS = [
-  {name:"Chambre",tag:"Rez-de-chaussée · 6 chambres",cap:"2 pers.",type:"Chambre",
-   text:"Lit double, déco artisanale et calme absolu. Idéale pour un voyageur seul ou un couple.",
-   chips:["Lit double","Salle de bain privée","TV"],imgs:["chambre-bois","chambre-bleue-2","salle-de-bain"]},
-  {name:"Chambre double",tag:"À l'étage · 4 chambres",cap:"2 pers.",type:"Chambre",
-   text:"Plus de lumière et de tranquillité à l'étage, avec coin bureau pour travailler.",
-   chips:["Lit double","Coin bureau","Climatisation"],imgs:["chambre-baobab","coin-bureau","salle-de-bain-2"]},
-  {name:"Duplex",tag:"3 duplex",cap:"jusqu'à 4 pers.",type:"Duplex",
-   text:"Chambre, salon et coin cuisine : l'espace d'un vrai chez-soi, parfait pour les familles.",
-   chips:["Salon","Cuisine équipée","TV","Salle de bain"],imgs:["salon-cuisine-rouge","chambre-bleue","salon-cuisine-rouge-2","sejour-tv"]},
-  {name:"Appartement",tag:"1 appartement",cap:"jusqu'à 4 pers.",type:"Appartement",
+  {name:"Chambre climatisée",tag:"9 chambres · rez & étage",cap:"1 à 2 pers.",type:"Chambre climatisée",price:"12 500 F",alt:"Chambre ventilée : 10 000 F",
+   text:"Lit double, climatisation, TV et salle de bain privée. Idéale pour un voyageur seul ou un couple.",
+   chips:["Climatisation","Lit double","TV","Salle de bain privée"],imgs:["chambre-fuchsia-1","chambre-nuit-3","chambre-feuillage-1","chambre-nuit-1","chambre-fuchsia-3","salle-de-bain"]},
+  {name:"Duplex",tag:"3 duplex",cap:"jusqu'à 4 pers.",type:"Duplex",price:"15 000 F",
+   text:"Chambre sous plafond en bois, salon et coin cuisine : l'espace d'un vrai chez-soi, parfait pour les familles.",
+   chips:["Salon","Coin cuisine","Climatisation","TV"],imgs:["duplex-salon-1","duplex-chambre-1","duplex-salon-2","duplex-chambre-2","duplex-chambre-3"]},
+  {name:"Appartement",tag:"1 appartement",cap:"jusqu'à 4 pers.",type:"Appartement",price:"30 000 F",
    text:"Un logement complet et indépendant, pensé pour les longs séjours et les missions.",
-   chips:["Salon","Cuisine équipée","Coin repas","Indépendant"],imgs:["salon-cuisine-bleu","salon-canape","cuisine-tv","chambre-bleue-2"]}
+   chips:["Salon","Cuisine équipée","Coin repas","Indépendant"],imgs:["salon-cuisine-bleu","salon-canape","cuisine-tv","sejour-tv"]}
 ];
 const unitsEl=document.getElementById('units');
 UNITS.forEach((u,ui)=>{
@@ -498,7 +536,7 @@ UNITS.forEach((u,ui)=>{
     <div class="dots">${u.imgs.map((_,i)=>`<b class="${i?'':'on'}"></b>`).join('')}</div></div>
     <div class="u-body"><div class="u-top"><h3>${u.name}</h3><span class="u-cap">${u.cap}</span></div><p>${u.text}</p>
     <div class="chips">${u.chips.map(c=>`<span>${c}</span>`).join('')}</div>
-    <div class="u-foot"><div><small>Tarif / nuit</small><strong>Sur demande</strong></div>
+    <div class="u-foot"><div><small>Tarif / nuit</small><strong>${u.price}</strong>${u.alt?`<span class="alt">${u.alt}</span>`:""}</div>
     <a href="#reserver" class="btn btn-wa" data-type="${u.type}"><svg><use href="#wa"/></svg>Réserver</a></div></div>`;
   unitsEl.appendChild(el);
   const tr=el.querySelector('.car-track'),dots=el.querySelectorAll('.dots b');
@@ -507,6 +545,13 @@ UNITS.forEach((u,ui)=>{
   el.querySelector('.arr.r').onclick=()=>tr.scrollBy({left:tr.clientWidth,behavior:'smooth'});
   tr.querySelectorAll('img').forEach(im=>im.onclick=()=>openLb(u.imgs,u.imgs.indexOf(im.dataset.f)));
 });
+
+/* ---------- Vidéos ---------- */
+const VIDS=[["visite-fuchsia","Chambre climatisée","Draps fuchsia"],["visite-nuit","Chambre climatisée","Couverture bleue"],["visite-feuillage","Chambre climatisée","Décor fleuri"],["visite-feuillage-2","Chambre climatisée","Décor fleuri, autre vue"]];
+const vidsEl=document.getElementById('vids');
+VIDS.forEach(([f,t,s])=>{const fig=document.createElement('figure');fig.className='vid';
+  fig.innerHTML=`<video src="${f}.mp4" poster="${f}.jpg" controls playsinline preload="none"></video><figcaption>${t}<span>${s}</span></figcaption>`;vidsEl.appendChild(fig)});
+vidsEl.addEventListener('play',e=>vidsEl.querySelectorAll('video').forEach(v=>v!==e.target&&v.pause()),true);
 
 /* ---------- Galerie ---------- */
 const mas=document.getElementById('masonry');
