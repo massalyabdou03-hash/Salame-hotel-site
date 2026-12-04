@@ -3,417 +3,364 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Salame Hôtel · Chambres, duplex et appartement meublés à Ziguinchor</title>
-<meta name="description" content="Salame Hôtel à Santhiaba, Ziguinchor : 14 chambres, duplex et appartement meublés avec salle de bain privée. Location à la nuitée dès 10 000 F. Réservation sur WhatsApp au 77 671 18 26.">
-<meta property="og:title" content="Salame Hôtel · Ziguinchor">
-<meta property="og:description" content="14 logements meublés à Santhiaba, Ziguinchor. Réservez sur WhatsApp.">
-<meta property="og:image" content="chambre-bleue.jpg">
+<title>Salame Hôtel, chambres, duplex et appartement meublés à Ziguinchor</title>
+<meta name="description" content="Salame Hôtel, quartier Santhiaba à Ziguinchor : 14 chambres, duplex et appartement meublés avec climatisation et salle de bain privée. Dès 10 000 F la nuit. Réservation sur WhatsApp au 77 671 18 26.">
+<meta property="og:title" content="Salame Hôtel, Ziguinchor">
+<meta property="og:description" content="14 logements meublés à Santhiaba, dès 10 000 F la nuit. Réservez sur WhatsApp.">
+<meta property="og:image" content="chambre-fuchsia-1.jpg">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#12301F">
+<meta name="theme-color" content="#20285A">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
 <style>
 :root{
-  --g9:#0E2619; --g8:#12301F; --g7:#1F4D3A; --g6:#2C6B52; --g1:#D5E6DC; --g0:#EEF5F1;
-  --gold:#D9A441; --gold-2:#F2C66D; --amber:#D97706;
-  --cream:#FBF7F0; --sand:#F3EBDD; --ink:#16201A; --muted:#5E6B62; --line:#E7DFD0;
-  --wa:#1FA855; --r:22px;
-  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
-  --sans:"Manrope",system-ui,-apple-system,sans-serif;
+  --ind:#20285A; --ind-2:#2E3A7C; --ind-ink:#161B40;
+  --rose:#C3246A; --rose-d:#A3195A;
+  --leaf:#2F6B4F;
+  --paper:#EDEFE6; --card:#FAFBF6; --line:#D5D9C8;
+  --ink:#1C1F2E; --muted:#585F71;
+  --wa:#1FAF5A;
+  --serif:"Young Serif",Georgia,serif;
+  --sans:"Onest",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:1180px;
 }
-*{box-sizing:border-box;margin:0;padding:0}
+*,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-button{font:inherit}
-.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--g6)}
-.eyebrow::before{content:"";width:26px;height:1.5px;background:currentColor;opacity:.7}
-h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.05;letter-spacing:-.01em}
-h2{font-size:clamp(2.3rem,7vw,3.6rem)}
-h2 em,h1 em{font-style:italic;color:var(--gold)}
-section{padding:88px 0}
-.lead{color:var(--muted);font-size:1.05rem;max-width:560px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:700;font-size:.97rem;border:0;cursor:pointer;transition:transform .18s,box-shadow .25s,background .25s;white-space:nowrap}
-.btn:active{transform:scale(.97)}
+body{margin:0;font-family:var(--sans);font-size:1.0625rem;line-height:1.6;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;margin:0;letter-spacing:-.01em}
+p{margin:0}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Boutons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:14px;padding:15px 22px;font:600 1rem/1 var(--sans);text-decoration:none;cursor:pointer;transition:background .2s,transform .2s}
 .btn svg{width:20px;height:20px;flex:none}
-.btn-wa{background:var(--wa);color:#fff;box-shadow:0 10px 24px -6px rgba(31,168,85,.55)}
-.btn-wa:hover{background:#17924A}
-.btn-gold{background:linear-gradient(135deg,var(--gold-2),var(--gold));color:var(--g9);box-shadow:0 12px 28px -8px rgba(217,164,65,.7)}
-.btn-gold:hover{box-shadow:0 16px 34px -8px rgba(217,164,65,.85)}
-.btn-line{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
-.btn-line:hover{background:rgba(255,255,255,.1)}
+.btn:active{transform:scale(.98)}
+.btn-rose{background:var(--rose);color:#fff}
+.btn-rose:hover{background:var(--rose-d)}
+.btn-ghost{background:transparent;color:var(--ind);box-shadow:inset 0 0 0 1.5px var(--ind)}
+.btn-ghost:hover{background:var(--ind);color:#fff}
 
-/* ---------- Header ---------- */
-header{position:fixed;inset:0 0 auto;z-index:50;padding-top:env(safe-area-inset-top);transition:background .35s,box-shadow .35s}
-header.solid{background:rgba(14,38,25,.92);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
-.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{display:flex;align-items:center;gap:11px;color:#fff}
-.brand img{width:42px;height:42px}
-.brand b{display:block;font-family:var(--serif);font-size:1.5rem;font-weight:700;line-height:.95;letter-spacing:.01em}
-.brand small{display:block;font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-2);font-weight:700;margin-top:3px}
+/* En-tête */
+header{position:fixed;inset:0 0 auto;z-index:50;padding-top:env(safe-area-inset-top);transition:background .3s,box-shadow .3s}
+header.solid{background:rgba(237,239,230,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;transition:color .3s}
+.brand img{width:40px;height:40px}
+.brand b{font-family:var(--serif);font-weight:400;font-size:1.35rem;line-height:1}
+header.solid .brand{color:var(--ind)}
 .links{display:flex;align-items:center;gap:28px}
-.links a:not(.btn){color:rgba(255,255,255,.85);font-weight:600;font-size:.92rem;position:relative}
-.links a:not(.btn)::after{content:"";position:absolute;left:0;right:100%;bottom:-6px;height:1.5px;background:var(--gold);transition:right .3s}
-.links a:not(.btn):hover::after{right:0}
-.nav .btn{padding:11px 18px;font-size:.88rem}
-@media(max-width:880px){.links a:not(.btn){display:none}}
+.links a:not(.btn){text-decoration:none;font-weight:500;font-size:.96rem;color:rgba(255,255,255,.85);transition:color .3s}
+.links a:not(.btn):hover{color:#fff}
+header.solid .links a:not(.btn){color:var(--ink)}
+.links .btn{padding:11px 18px;font-size:.94rem}
+@media(max-width:860px){.links a:not(.btn){display:none}}
 
-/* ---------- Hero ---------- */
-.hero{position:relative;min-height:100svh;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:var(--g9)}
-.slides{position:absolute;inset:0}
-.slides div{position:absolute;inset:-4%;background-size:cover;background-position:center;opacity:0;animation:slide 24s infinite}
-.slides div:nth-child(1){background-image:url(chambre-bleue.jpg);animation-delay:0s}
-.slides div:nth-child(2){background-image:url(salon-cuisine-rouge.jpg);animation-delay:8s}
-.slides div:nth-child(3){background-image:url(chambre-baobab.jpg);animation-delay:16s}
-@keyframes slide{0%{opacity:0;transform:scale(1.12)}6%{opacity:1}33%{opacity:1}40%{opacity:0;transform:scale(1)}100%{opacity:0}}
-.hero::after{content:"";position:absolute;inset:0;background:
-  radial-gradient(120% 70% at 50% 0%,rgba(14,38,25,.15),transparent 60%),
-  linear-gradient(180deg,rgba(10,26,17,.55) 0%,rgba(10,26,17,.15) 30%,rgba(10,26,17,.72) 70%,rgba(10,26,17,.97) 100%)}
-.hero-in{position:relative;z-index:2;padding:130px 0 34px}
-.hero .eyebrow{color:var(--gold-2)}
-.hero h1{font-size:clamp(3.1rem,13vw,6.4rem);margin:16px 0 18px;max-width:900px}
-.hero p.sub{font-size:clamp(1.02rem,2.8vw,1.22rem);color:rgba(255,255,255,.88);max-width:540px;margin-bottom:30px}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
-.quick{margin-top:40px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:24px;padding:14px;display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:10px;align-items:end}
-.quick>*{min-width:0}
-.quick label{display:block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7);font-weight:700;margin:0 0 6px 4px}
-.quick input,.quick select{width:100%;font:inherit;font-size:16px;color:#fff;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:12px 14px;-webkit-appearance:none;appearance:none;color-scheme:dark;min-height:48px}
-.quick select option{color:#111}
-.quick .btn{min-height:48px}
-@media(max-width:820px){.quick{grid-template-columns:1fr 1fr}.quick .q-type{grid-column:1/-1}.quick .btn{grid-column:1/-1}}
-.scroll-hint{position:absolute;z-index:2;left:50%;bottom:calc(10px + env(safe-area-inset-bottom));width:1px;height:34px;background:linear-gradient(var(--gold-2),transparent);animation:hint 2s infinite}
-@keyframes hint{0%{transform:translate(-50%,-6px);opacity:0}50%{opacity:1}100%{transform:translate(-50%,8px);opacity:0}}
-@media(max-width:820px){.scroll-hint{display:none}}
+/* Accueil */
+.hero{padding:0;background:var(--ind);color:#fff;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;min-height:min(100svh,880px)}
+.hero-text{padding:150px 56px 72px max(24px,calc((100vw - var(--wrap))/2 + 24px));display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-size:clamp(2.7rem,6.2vw,5rem);max-width:11ch}
+.hero .sub{margin-top:22px;font-size:1.13rem;color:rgba(255,255,255,.8);max-width:44ch}
+.quick{margin-top:38px;background:var(--card);color:var(--ink);border-radius:20px;padding:10px;display:grid;grid-template-columns:.9fr .9fr 1.5fr auto;gap:6px;max-width:700px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.quick label{display:block;font-size:.78rem;font-weight:600;color:var(--muted);margin-bottom:2px}
+.quick>div{padding:8px 12px;border-radius:12px;min-width:0}
+.quick>div:focus-within{background:var(--paper)}
+.quick input,.quick select{width:100%;border:0;background:transparent;font:500 .98rem var(--sans);color:var(--ink);padding:2px 0;min-height:28px}
+.quick input:focus,.quick select:focus{outline:none}
+.quick .btn{height:100%;min-height:56px}
+.hero .note{margin-top:14px;font-size:.9rem;color:rgba(255,255,255,.62)}
+.hero-photo{position:relative;min-height:420px}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(32,40,90,.35),transparent 30%)}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;min-height:0}
+  .hero-photo{order:-1;min-height:0;aspect-ratio:4/3.4}
+  .hero-photo::after{background:linear-gradient(180deg,rgba(22,27,64,.55),transparent 35%,transparent 70%,var(--ind))}
+  .hero-text{padding:8px 24px 56px}
+  .quick{grid-template-columns:1fr 1fr}
+  .quick .q-type,.quick .btn{grid-column:1/-1}
+}
 
-/* ---------- Bandeau défilant ---------- */
-.marquee{background:var(--g8);color:var(--g1);overflow:hidden;padding:18px 0;border-top:1px solid rgba(255,255,255,.06)}
-.marquee-track{display:flex;gap:48px;width:max-content;animation:mq 34s linear infinite}
-.marquee span{display:flex;align-items:center;gap:48px;font-family:var(--serif);font-size:1.45rem;font-style:italic;white-space:nowrap}
-.marquee span::after{content:"✦";font-style:normal;font-size:.8rem;color:var(--gold)}
-@keyframes mq{to{transform:translateX(-50%)}}
+/* Clé d'hôtel : l'élément signature */
+.key{--c:var(--rose);position:absolute;width:118px;padding:46px 10px 20px;border-radius:59px 59px 22px 22px;background:var(--c);color:#fff;text-align:center;transform-origin:50% -34px;box-shadow:0 18px 30px -14px rgba(0,0,0,.55),inset 0 -6px 0 rgba(0,0,0,.12)}
+.key::before{content:"";position:absolute;top:16px;left:50%;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--paper);box-shadow:inset 0 2px 3px rgba(0,0,0,.35)}
+.key::after{content:"";position:absolute;top:-36px;left:50%;width:42px;height:42px;margin-left:-21px;border-radius:50%;border:3.5px solid #C9CCD6;border-bottom-color:#9EA2B0}
+.key small{display:block;font-size:.76rem;font-weight:600;opacity:.85;line-height:1.25}
+.key b{display:block;font-family:var(--serif);font-weight:400;font-size:2rem;line-height:1.05;margin:4px 0 2px;white-space:nowrap}
+.key{z-index:2}
+.hero .key{right:9%;bottom:12%;width:auto;min-width:132px;padding-inline:18px;transform:rotate(-7deg);--c:var(--rose)}
+.hero .key b{font-size:1.75rem}
+.hero .key::before{background:var(--ind)}
+@media(max-width:900px){.hero .key{right:20px;bottom:auto;top:calc(100% - 150px);min-width:112px;padding:40px 14px 16px}.hero .key b{font-size:1.45rem}}
+@keyframes swing{0%{transform:rotate(26deg)}35%{transform:rotate(-17deg)}60%{transform:rotate(4deg)}80%{transform:rotate(-10deg)}100%{transform:rotate(-7deg)}}
+.hero .key{animation:swing 1.9s cubic-bezier(.3,.6,.3,1) .4s both}
 
-/* ---------- Bienvenue ---------- */
-.welcome{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
-.collage{position:relative;aspect-ratio:1/1.05}
-.collage img{position:absolute;object-fit:cover;border-radius:var(--r);box-shadow:0 30px 60px -20px rgba(18,48,31,.45)}
-.collage .c1{inset:0 22% 18% 0;width:78%;height:82%}
-.collage .c2{right:0;bottom:0;width:52%;height:56%;border:8px solid var(--cream)}
-.badge{position:absolute;left:-10px;bottom:6%;background:var(--g8);color:#fff;border-radius:20px;padding:16px 20px;box-shadow:0 20px 40px -14px rgba(14,38,25,.6);z-index:2}
-.badge b{font-family:var(--serif);font-size:2.6rem;line-height:1;color:var(--gold-2);display:block}
-.badge small{font-size:.78rem;letter-spacing:.06em;color:var(--g1)}
-.welcome h2{margin:14px 0 20px}
-.welcome p+p{margin-top:14px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
-.stat{border:1px solid var(--line);border-radius:18px;padding:16px 14px;background:#fff}
-.stat b{font-family:var(--serif);font-size:2rem;color:var(--g7);display:block;line-height:1}
-.stat span{font-size:.82rem;color:var(--muted)}
-@media(max-width:900px){.welcome{grid-template-columns:1fr;gap:40px}.collage{max-width:520px;width:100%;margin-inline:auto}}
+/* Atouts */
+.facts{padding:0;background:var(--card);border-bottom:1px solid var(--line)}
+.facts ul{list-style:none;margin:0 auto;padding:26px 24px;max-width:var(--wrap);display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px 28px}
+.facts li{display:flex;align-items:center;gap:12px;font-weight:500;font-size:.98rem}
+.facts svg{width:26px;height:26px;color:var(--rose);flex:none}
+@media(max-width:700px){.facts ul{display:grid;grid-template-columns:1fr 1fr;gap:16px}.facts li{font-size:.92rem;align-items:flex-start}}
 
-/* ---------- Atouts ---------- */
-#atouts{background:var(--sand)}
-.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:42px}
-.head h2{margin-top:12px}
-.perks{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.perk{background:var(--cream);border-radius:var(--r);padding:28px 24px;position:relative;overflow:hidden;transition:transform .35s,box-shadow .35s}
-.perk:hover{transform:translateY(-4px);box-shadow:0 24px 40px -22px rgba(18,48,31,.35)}
-.perk i{width:54px;height:54px;border-radius:16px;background:var(--g8);color:var(--gold-2);display:grid;place-items:center;margin-bottom:18px}
-.perk i svg{width:26px;height:26px}
-.perk h3{font-size:1.55rem;margin-bottom:6px}
-.perk p{color:var(--muted);font-size:.94rem}
-@media(max-width:900px){.perks{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.perks{grid-template-columns:1fr}.perk{display:grid;grid-template-columns:54px 1fr;gap:4px 16px;padding:20px}.perk i{grid-row:span 2;margin:0}}
+/* Titres de section */
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px 48px;flex-wrap:wrap;margin-bottom:48px}
+.head h2{font-size:clamp(2.1rem,4.4vw,3.3rem);max-width:16ch}
+.head p{color:var(--muted);max-width:46ch}
 
-/* ---------- Logements ---------- */
-.units{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-@media(max-width:1060px){.units{grid-template-columns:repeat(2,1fr)}}
-.unit{background:#fff;border-radius:26px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:box-shadow .35s,transform .35s}
-.unit:hover{box-shadow:0 30px 60px -30px rgba(18,48,31,.45);transform:translateY(-3px)}
-.car{position:relative;aspect-ratio:5/4;overflow:hidden;background:var(--sand)}
-.car-track{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-ms-overflow-style:none}
+/* Logements */
+.units{display:grid;gap:72px}
+.unit{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.unit:nth-child(even) .car{order:2}
+.car{position:relative}
+.car-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:28px;aspect-ratio:4/3.6;background:#d9dccd}
 .car-track::-webkit-scrollbar{display:none}
 .car-track img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start;cursor:zoom-in}
-.car .tag{position:absolute;top:14px;left:14px;background:rgba(14,38,25,.82);backdrop-filter:blur(6px);color:#fff;font-size:.74rem;font-weight:700;letter-spacing:.08em;padding:7px 13px;border-radius:999px}
-.car .count{position:absolute;top:14px;right:14px;background:rgba(255,255,255,.92);color:var(--g8);font-size:.74rem;font-weight:800;padding:6px 11px;border-radius:999px}
-.dots{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:6px;pointer-events:none}
-.dots b{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.55);transition:all .3s}
-.dots b.on{background:#fff;width:20px;border-radius:4px}
-.car .arr{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:var(--g8);font-size:1.3rem;display:grid;place-items:center;cursor:pointer;opacity:0;transition:opacity .3s}
-.car:hover .arr{opacity:1}.car .arr.l{left:12px}.car .arr.r{right:12px}
-@media(hover:none){.car .arr{display:none}}
-.u-body{padding:24px 24px 26px;display:flex;flex-direction:column;flex:1}
-.u-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.u-body h3{font-size:2rem}
-.u-cap{font-size:.82rem;color:var(--g6);font-weight:700;white-space:nowrap}
-.u-body p{color:var(--muted);margin:8px 0 16px;font-size:.96rem}
-.chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:22px}
-.chips span{font-size:.8rem;font-weight:600;background:var(--g0);color:var(--g7);padding:6px 12px;border-radius:999px}
-.u-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:18px;border-top:1px solid var(--line)}
-.u-foot small{display:block;font-size:.74rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;font-weight:700}
-.u-foot strong{font-family:var(--serif);font-size:1.35rem;color:var(--g8)}
-.u-foot .btn{padding:12px 18px;font-size:.88rem}
-@media(max-width:760px){.units{grid-template-columns:1fr}}
+.car .key{top:-14px;right:28px;transform:rotate(6deg)}
+.unit:nth-child(even) .car .key{right:auto;left:28px;transform:rotate(-6deg)}
+.car-ui{display:flex;align-items:center;justify-content:space-between;margin-top:14px}
+.dots{display:flex;gap:6px}
+.dots b{width:7px;height:7px;border-radius:4px;background:#BFC3B2;transition:width .3s,background .3s}
+.dots b.on{width:22px;background:var(--ind)}
+.arrows{display:flex;gap:8px}
+.arrows button{width:42px;height:42px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ind);font-size:1.3rem;cursor:pointer;display:grid;place-items:center}
+.arrows button:hover{border-color:var(--ind)}
+.u-info h3{font-size:clamp(2rem,3.4vw,2.7rem)}
+.u-info .cap{margin-top:8px;color:var(--muted);font-weight:500}
+.u-info .txt{margin-top:18px;max-width:42ch}
+.feat{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.feat li{display:flex;gap:10px;align-items:center;font-size:.97rem}
+.feat li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--rose);flex:none}
+.price{margin-top:30px;padding-top:24px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.price strong{font-family:var(--serif);font-weight:400;font-size:2.2rem;color:var(--ind);line-height:1}
+.price strong span{font-family:var(--sans);font-size:.95rem;color:var(--muted);margin-left:6px}
+.price .alt{display:block;margin-top:8px;font-size:.92rem;color:var(--muted)}
+@media(max-width:860px){
+  .unit{grid-template-columns:1fr;gap:26px}
+  .unit:nth-child(even) .car{order:0}
+  .units{gap:64px}
+  .key{width:96px;padding:38px 8px 16px}
+  .key b{font-size:1.6rem}
+  .car .key{right:18px}.unit:nth-child(even) .car .key{left:auto;right:18px;transform:rotate(6deg)}
+}
+@media(max-width:420px){.feat{grid-template-columns:1fr}}
 
-.u-foot .alt{display:block;font-size:.78rem;color:var(--muted);margin-top:2px}
-.u-foot strong small{display:inline;font-family:var(--sans,inherit);font-size:.78rem;letter-spacing:0;text-transform:none;color:var(--muted);font-weight:600}
+/* Vidéos */
+#videos{background:var(--ind);color:#fff}
+#videos .head p{color:rgba(255,255,255,.72)}
+.vids{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.vid{margin:0}
+.vid video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:22px;background:var(--ind-ink)}
+.vid figcaption{margin-top:12px;font-weight:600}
+.vid figcaption span{display:block;font-weight:400;font-size:.92rem;color:rgba(255,255,255,.65)}
+@media(max-width:900px){.vids{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:0 24px 8px;scrollbar-width:none}.vids::-webkit-scrollbar{display:none}.vid{flex:0 0 min(70%,300px);scroll-snap-align:center}}
 
-/* ---------- Visite vidéo ---------- */
-#video{background:var(--sand)}
-.vids{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.vid{margin:0;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden}
-.vid video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:var(--g9)}
-.vid figcaption{padding:12px 14px;font-size:.86rem;font-weight:600;color:var(--g8)}
-.vid figcaption span{display:block;font-weight:500;color:var(--muted);font-size:.78rem}
-@media(max-width:900px){.vids{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.vids{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-20px;padding:0 20px 6px;scrollbar-width:none}.vids::-webkit-scrollbar{display:none}.vid{flex:0 0 72%;scroll-snap-align:center}}
-
-/* ---------- Galerie ---------- */
-#galerie{background:var(--g9);color:#fff}
-#galerie .eyebrow{color:var(--gold-2)}
-#galerie .lead{color:rgba(255,255,255,.7)}
+/* Photos */
 .filters{display:flex;gap:8px;flex-wrap:wrap}
-.filters button{border:1px solid rgba(255,255,255,.22);background:transparent;color:rgba(255,255,255,.8);padding:9px 16px;border-radius:999px;font-weight:600;font-size:.86rem;cursor:pointer;transition:all .25s}
-.filters button.on{background:var(--gold);border-color:var(--gold);color:var(--g9)}
-.masonry{columns:3 260px;column-gap:12px}
-.masonry button{display:block;width:100%;margin:0 0 12px;border:0;padding:0;border-radius:16px;overflow:hidden;cursor:zoom-in;break-inside:avoid;position:relative;background:var(--g8)}
-.masonry img{width:100%;height:auto;transition:transform .6s,opacity .4s}
-.masonry button:hover img{transform:scale(1.05)}
-.masonry button span{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.65));font-size:.82rem;text-align:left;opacity:0;transition:opacity .3s}
-.masonry button:hover span{opacity:1}
-.masonry button.hide{display:none}
-@media(max-width:560px){.masonry{columns:2;column-gap:8px}.masonry button{margin-bottom:8px;border-radius:12px}}
+.filters button{border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:10px 16px;border-radius:12px;font:500 .94rem var(--sans);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ind);border-color:var(--ind);color:#fff}
+.masonry{columns:4 220px;column-gap:14px}
+.masonry button{display:block;width:100%;margin:0 0 14px;padding:0;border:0;border-radius:18px;overflow:hidden;cursor:zoom-in;break-inside:avoid;background:#d9dccd}
+.masonry img{width:100%;height:auto;transition:transform .5s}
+.masonry button:hover img{transform:scale(1.04)}
+.masonry button[hidden]{display:none}
+.more{margin-top:26px;text-align:center}
+@media(max-width:560px){.masonry{columns:2;column-gap:10px}.masonry button{margin-bottom:10px;border-radius:14px}}
 
-/* ---------- Lightbox ---------- */
-.lb{position:fixed;inset:0;z-index:100;background:rgba(6,14,9,.96);display:none;align-items:center;justify-content:center}
-.lb.open{display:flex;animation:fade .25s}
-@keyframes fade{from{opacity:0}}
-.lb img{max-height:84vh;max-width:min(94vw,720px);border-radius:14px;object-fit:contain}
-.lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.1);color:#fff;font-size:1.6rem;cursor:pointer;display:grid;place-items:center}
-.lb .x{top:calc(14px + env(safe-area-inset-top));right:14px}
-.lb .pv{left:10px;top:50%;transform:translateY(-50%)}.lb .nx{right:10px;top:50%;transform:translateY(-50%)}
-.lb-cap{position:absolute;bottom:calc(20px + env(safe-area-inset-bottom));left:0;right:0;text-align:center;color:rgba(255,255,255,.85);font-size:.9rem}
-
-/* ---------- Réservation ---------- */
-#reserver{background:var(--g8);color:#fff;position:relative;overflow:hidden}
-#reserver::before{content:"";position:absolute;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(217,164,65,.22),transparent 65%);top:-260px;right:-200px}
-#reserver::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(44,107,82,.6),transparent 65%);bottom:-200px;left:-160px}
-.book{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:start}
-#reserver .eyebrow{color:var(--gold-2)}
-#reserver h2{margin:14px 0 18px}
-#reserver .lead{color:rgba(255,255,255,.75)}
-.steps{list-style:none;margin:32px 0 30px;display:grid;gap:20px;counter-reset:s}
-.steps li{display:grid;grid-template-columns:44px 1fr;gap:16px;counter-increment:s}
-.steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold-2);display:grid;place-items:center;font-family:var(--serif);font-size:1.35rem;font-weight:700}
-.steps h4{font-size:1.02rem;margin-bottom:2px}
-.steps p{color:rgba(255,255,255,.68);font-size:.92rem}
-.pay{display:flex;flex-wrap:wrap;gap:8px}
-.pay span{border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);padding:8px 14px;border-radius:999px;font-size:.84rem;font-weight:600}
-.pay span.hl{border-color:var(--gold);color:var(--gold-2)}
-form.card{background:var(--cream);color:var(--ink);border-radius:28px;padding:30px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
-form.card h3{font-size:2rem}
-form.card>p{color:var(--muted);font-size:.92rem;margin:4px 0 22px}
+/* Réservation */
+#reserver{background:var(--card);border-top:1px solid var(--line)}
+.book{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.book h2{font-size:clamp(2.1rem,4.4vw,3.3rem)}
+.book .lead{margin-top:16px;color:var(--muted);max-width:40ch}
+.steps{list-style:none;counter-reset:s;padding:0;margin:36px 0 0;display:grid;gap:22px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:16px}
+.steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--paper);color:var(--ind);font-family:var(--serif);font-size:1.25rem;display:grid;place-items:center}
+.steps b{display:block;font-weight:600}
+.steps span{color:var(--muted);font-size:.97rem}
+.pay{margin-top:34px}
+.pay p{font-weight:600;font-size:.95rem}
+.pay ul{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.pay li{padding:7px 13px;border-radius:10px;background:var(--paper);font-size:.92rem}
+form.card{background:var(--paper);border-radius:28px;padding:34px}
+form.card h3{font-size:1.8rem}
+.field{margin-top:16px}
+.field label{display:block;font-size:.88rem;font-weight:600;margin-bottom:6px}
+.field label span{font-weight:400;color:var(--muted)}
+.field input,.field select,.field textarea{width:100%;font:500 1rem var(--sans);color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;min-height:50px}
+.field textarea{resize:vertical;min-height:84px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--ind);box-shadow:0 0 0 3px rgba(32,40,90,.14)}
+.field input.err{border-color:var(--rose);box-shadow:0 0 0 3px rgba(195,36,106,.15)}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.field{margin-bottom:14px}
-.field label{display:block;font-size:.76rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--g7);margin-bottom:7px}
-.field input,.field select,.field textarea{width:100%;font:inherit;font-size:16px;padding:13px 15px;border:1.5px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);-webkit-appearance:none;appearance:none;min-height:50px}
-.field textarea{min-height:0;resize:vertical}
-.field select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%231F4D3A' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right 15px center;padding-right:38px}
-.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--g6);box-shadow:0 0 0 4px var(--g1)}
-.field .err{border-color:#C0462B!important;box-shadow:0 0 0 4px #F6DCD4!important}
-.summary{display:flex;justify-content:space-between;align-items:center;background:var(--g0);border-radius:14px;padding:12px 16px;margin:4px 0 16px;font-size:.9rem;color:var(--g7);font-weight:600}
+.summary{margin-top:18px;padding:14px 16px;border-radius:12px;background:var(--card);display:flex;justify-content:space-between;gap:12px;font-size:.96rem}
 .summary[hidden]{display:none}
-.summary b{font-family:var(--serif);font-size:1.5rem}
-form.card .btn{width:100%;padding:17px}
-.note{text-align:center;font-size:.8rem;color:var(--muted);margin-top:12px}
-@media(max-width:900px){.book{grid-template-columns:1fr;gap:40px}}
-@media(max-width:420px){.row{grid-template-columns:1fr;gap:0}form.card{padding:22px 18px;border-radius:24px}}
+.summary b{color:var(--ind)}
+form.card .btn{width:100%;margin-top:20px;padding:17px}
+form.card .call{margin-top:14px;text-align:center;font-size:.94rem;color:var(--muted)}
+form.card .call a{font-weight:600;color:var(--ind)}
+@media(max-width:900px){.book{grid-template-columns:1fr;gap:44px}}
+@media(max-width:420px){form.card{padding:24px 18px;border-radius:22px}.row{grid-template-columns:1fr;gap:0}}
 
-/* ---------- Contact ---------- */
-.contact{display:grid;grid-template-columns:1fr 1.15fr;gap:22px;align-items:stretch}
-.c-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px}
-.c-card h3{font-size:2.1rem;margin:10px 0 18px}
-.c-line{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
-.c-line i{width:44px;height:44px;border-radius:14px;background:var(--g0);color:var(--g7);display:grid;place-items:center}
-.c-line i svg{width:22px;height:22px}
-.c-line small{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
-.c-line a,.c-line span{font-weight:700;font-size:1.02rem}
-.c-line a:hover{color:var(--g6)}
-.c-btns{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
-.c-btns .btn{flex:1;min-width:150px}
-.btn-dark{background:var(--g8);color:#fff}
-.btn-dark:hover{background:var(--g7)}
-.map{border-radius:var(--r);overflow:hidden;min-height:380px;background:var(--sand);border:1px solid var(--line)}
-.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block;filter:saturate(.85)}
-@media(max-width:860px){.contact{grid-template-columns:1fr}.map,.map iframe{min-height:300px}}
+/* Contact */
+.contact{display:grid;grid-template-columns:.85fr 1.15fr;gap:24px}
+.c-info h2{font-size:clamp(2.1rem,4.4vw,3.3rem)}
+.c-list{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:22px}
+.c-list li{display:grid;grid-template-columns:28px 1fr;gap:14px}
+.c-list svg{width:24px;height:24px;color:var(--rose);margin-top:2px}
+.c-list b{display:block;font-weight:600}
+.c-list a{color:var(--ind);font-weight:500}
+.c-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.map{border-radius:28px;overflow:hidden;min-height:420px;background:#d9dccd}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+@media(max-width:860px){.contact{grid-template-columns:1fr;gap:36px}.map,.map iframe{min-height:300px}}
 
-/* ---------- Footer ---------- */
-footer{background:var(--g9);color:rgba(255,255,255,.62);padding:56px 0 calc(100px + env(safe-area-inset-bottom));font-size:.88rem}
-.f-top{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:22px}
-.f-top p{max-width:340px;margin-top:14px}
-.f-cols{display:flex;gap:48px;flex-wrap:wrap}
-.f-cols h5{color:#fff;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:12px}
-.f-cols a{display:block;padding:3px 0}
-.f-cols a:hover{color:var(--gold-2)}
-.f-bot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.8rem}
+/* Pied de page */
+footer{background:var(--ind-ink);color:rgba(255,255,255,.72);padding:56px 0 calc(40px + env(safe-area-inset-bottom));font-size:.94rem}
+.f-top{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:flex-start}
+footer .brand{color:#fff}
+footer nav{display:flex;gap:22px;flex-wrap:wrap}
+footer nav a{text-decoration:none}
+footer nav a:hover{color:#fff}
+.f-bot{margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;font-size:.86rem;color:rgba(255,255,255,.5)}
 
-/* ---------- WhatsApp flottant ---------- */
-.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;width:62px;height:62px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 12px 28px -6px rgba(31,168,85,.6);transform:scale(0);transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
-.fab.show{transform:scale(1)}
-.fab svg{width:32px;height:32px}
-.fab::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ping 2.4s infinite}
-@keyframes ping{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.6);opacity:0}}
+/* WhatsApp flottant */
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 14px 28px -10px rgba(0,0,0,.45);opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .3s,transform .3s}
+.fab.show{opacity:1;transform:none;pointer-events:auto}
+.fab svg{width:30px;height:30px}
 
-.rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
-.rv.in{opacity:1;transform:none}
-.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.slides div:first-child{opacity:1}html{scroll-behavior:auto}}
+/* Visionneuse */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(14,17,40,.95);display:none;align-items:center;justify-content:center;padding:60px 64px 70px}
+.lb.open{display:flex}
+.lb img{max-width:100%;max-height:100%;border-radius:14px;object-fit:contain}
+.lb button{position:absolute;border:0;background:rgba(255,255,255,.12);color:#fff;width:50px;height:50px;border-radius:50%;font-size:1.6rem;cursor:pointer;display:grid;place-items:center}
+.lb button:hover{background:rgba(255,255,255,.22)}
+.lb .x{top:calc(14px + env(safe-area-inset-top));right:14px}
+.lb .pv{left:12px;top:50%;transform:translateY(-50%)}
+.lb .nx{right:12px;top:50%;transform:translateY(-50%)}
+.lb p{position:absolute;bottom:calc(20px + env(safe-area-inset-bottom));left:0;right:0;text-align:center;color:rgba(255,255,255,.8);font-size:.92rem}
+@media(max-width:560px){.lb{padding:64px 8px 70px}.lb .pv,.lb .nx{top:auto;bottom:calc(10px + env(safe-area-inset-bottom));transform:none;width:44px;height:44px}}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm4.52 11.99c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.29ZM12.04 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.24 8.23Z"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.650-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm4.52 11.99c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.050-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.29ZM12.04 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.230-8.24 8.23Z"/></symbol>
   <symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.6"/></g></symbol>
   <symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z"/></symbol>
   <symbol id="clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="snow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17"/><path d="m9 4 3 2 3-2M9 20l3-2 3 2"/></g></symbol>
+  <symbol id="shower" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 21V7a4 4 0 0 1 8 0"/><path d="M9 7h6l-1 3h-4Z"/><path d="M11 13v.5M13 15v.5M15 13v.5M12 18v.5M16 17v.5"/></g></symbol>
+  <symbol id="tv" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8"/></g></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></symbol>
+  <symbol id="wallet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 7h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a1 1 0 0 1-1-1V7Zm0 0 11-3v3"/><circle cx="16" cy="13.5" r="1.2" fill="currentColor"/></g></symbol>
 </svg>
 
 <header id="hd">
   <div class="wrap nav">
-    <a href="#" class="brand" aria-label="Salame Hôtel, retour en haut">
-      <img src="logo.svg" alt="" width="42" height="42">
-      <span><b>Salame Hôtel</b><small>Ziguinchor</small></span>
-    </a>
-    <nav class="links">
-      <a href="#bienvenue">L'hôtel</a>
+    <a href="#" class="brand" aria-label="Salame Hôtel, retour en haut"><img src="logo.svg" alt="" width="40" height="40"><b>Salame Hôtel</b></a>
+    <nav class="links" aria-label="Navigation principale">
       <a href="#logements">Logements</a>
-      <a href="#galerie">Galerie</a>
+      <a href="#videos">Vidéos</a>
+      <a href="#photos">Photos</a>
       <a href="#contact">Contact</a>
-      <a href="#reserver" class="btn btn-gold">Réserver</a>
+      <a href="#reserver" class="btn btn-rose">Réserver</a>
     </nav>
   </div>
 </header>
 
-<section class="hero" style="padding:0">
-  <div class="slides" aria-hidden="true"><div></div><div></div><div></div></div>
-  <div class="wrap hero-in">
-    <span class="eyebrow">Santhiaba · Ziguinchor · Casamance</span>
-    <h1>Dormez bien,<br><em>vivez</em> la Casamance.</h1>
-    <p class="sub">Chambres, duplex et appartement meublés, au cœur du quartier Santhiaba. Propres, calmes, prêts à vous accueillir pour une nuit ou pour un mois.</p>
-    <div class="hero-ctas">
-      <a href="#reserver" class="btn btn-gold">Réserver mon séjour</a>
-      <a href="#logements" class="btn btn-line">Découvrir les logements</a>
+<main>
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-text">
+      <h1>Votre chambre à Ziguinchor</h1>
+      <p class="sub">Chambres, duplex et appartement meublés au quartier Santhiaba. Climatisation, salle de bain privée, location à la nuitée.</p>
+      <form class="quick" id="quick" aria-label="Demander la disponibilité">
+        <div><label for="q-arr">Arrivée</label><input type="date" id="q-arr"></div>
+        <div><label for="q-dep">Départ</label><input type="date" id="q-dep"></div>
+        <div class="q-type"><label for="q-type">Logement</label>
+          <select id="q-type"><option>Chambre climatisée</option><option>Chambre ventilée</option><option>Duplex</option><option>Appartement</option><option>Peu importe</option></select></div>
+        <button class="btn btn-rose" type="submit"><svg><use href="#wa"/></svg>Vérifier</button>
+      </form>
+      <p class="note">La réponse arrive sur WhatsApp, en général dans la journée.</p>
     </div>
-    <form class="quick" id="quick" aria-label="Recherche rapide">
-      <div><label for="q-arr">Arrivée</label><input type="date" id="q-arr"></div>
-      <div><label for="q-dep">Départ</label><input type="date" id="q-dep"></div>
-      <div class="q-type"><label for="q-type">Logement</label>
-        <select id="q-type"><option>Chambre climatisée</option><option>Chambre ventilée</option><option>Duplex</option><option>Appartement</option><option>Peu importe</option></select></div>
-      <button class="btn btn-wa" type="submit"><svg><use href="#wa"/></svg>Disponibilité</button>
-    </form>
-  </div>
-  <span class="scroll-hint" aria-hidden="true"></span>
-</section>
-
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    <span>14 logements meublés</span><span>Salle de bain privée</span><span>Location à la nuitée</span><span>Accueil chaleureux</span><span>Paiement Wave &amp; Orange Money</span><span>Santhiaba, Ziguinchor</span>
-    <span>14 logements meublés</span><span>Salle de bain privée</span><span>Location à la nuitée</span><span>Accueil chaleureux</span><span>Paiement Wave &amp; Orange Money</span><span>Santhiaba, Ziguinchor</span>
-  </div>
-</div>
-
-<section id="bienvenue">
-  <div class="wrap welcome">
-    <div class="collage rv">
-      <img class="c1" src="chambre-baobab.jpg" alt="Chambre avec tête de lit en bois et tableau baobab" loading="lazy">
-      <img class="c2" src="salon-canape.jpg" alt="Coin salon lumineux avec canapé" loading="lazy">
-      <div class="badge"><b>14</b><small>logements meublés</small></div>
-    </div>
-    <div class="rv d1">
-      <span class="eyebrow">Bienvenue chez nous</span>
-      <h2>Une adresse <em>simple</em>, soignée et chaleureuse.</h2>
-      <p class="lead">Au cœur du quartier Santhiaba, Salame Hôtel vous accueille dans des logements entretenus chaque jour avec soin.</p>
-      <p class="lead">Touristes, familles en visite, professionnels en mission : on vous reçoit comme à la maison, avec la <em style="font-family:var(--serif);font-size:1.15em;color:var(--g7)">teranga</em> casamançaise.</p>
-      <div class="stats">
-        <div class="stat"><b>14</b><span>logements</span></div>
-        <div class="stat"><b>24h</b><span>par nuitée</span></div>
-        <div class="stat"><b>7j/7</b><span>accueil</span></div>
-      </div>
+    <div class="hero-photo">
+      <img src="chambre-fuchsia-1.jpg" alt="Chambre climatisée de Salame Hôtel, lit double aux draps fuchsia" fetchpriority="high">
+      <div class="key" aria-hidden="true"><small>dès</small><b>10 000 F</b><small>la nuit</small></div>
     </div>
   </div>
 </section>
 
-<section id="atouts">
-  <div class="wrap">
-    <div class="head rv">
-      <div><span class="eyebrow">Le confort, sans compromis</span><h2>Tout pour un séjour <em>serein</em></h2></div>
-      <p class="lead">L'essentiel est là, bien pensé, pour que vous n'ayez qu'à poser vos valises.</p>
-    </div>
-    <div class="perks">
-      <div class="perk rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 2v20M4.9 6l14.2 12M19.1 6 4.9 18M2 12h20"/></svg></i><h3>Fraîcheur</h3><p>Climatisation ou ventilateur selon le logement, pour des nuits reposantes.</p></div>
-      <div class="perk rv d1"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 12h16v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-3ZM6 12V5a2 2 0 0 1 4 0M7 20l-1 2M17 20l1 2"/></svg></i><h3>Salle de bain privée</h3><p>Douche, lavabo et toilettes dans chaque logement.</p></div>
-      <div class="perk rv d2"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8"/></svg></i><h3>Télévision</h3><p>Écran plat pour vous détendre en fin de journée.</p></div>
-      <div class="perk rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 11h18M5 11v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8M8 7s1-1 1-3M12 7s1-1 1-3M16 7s1-1 1-3"/></svg></i><h3>Cuisine équipée</h3><p>Plaques de cuisson, vaisselle et ustensiles dans les duplex et l'appartement.</p></div>
-      <div class="perk rv d1"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M2 18v-6a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3v6M2 15h20M5 9V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3"/></svg></i><h3>Linge fourni</h3><p>Draps propres et serviettes qui vous attendent à l'arrivée.</p></div>
-      <div class="perk rv d2"><i><svg width="26" height="26"><use href="#clock"/></svg></i><h3>À la nuitée</h3><p>Séjour de 24 h, court ou long : c'est vous qui choisissez.</p></div>
-    </div>
-  </div>
+<section class="facts" aria-label="Ce qui vous attend">
+  <ul>
+    <li><svg><use href="#snow"/></svg>Climatisation</li>
+    <li><svg><use href="#shower"/></svg>Salle de bain privée</li>
+    <li><svg><use href="#tv"/></svg>Télévision</li>
+    <li><svg><use href="#moon"/></svg>Location à la nuitée (24 h)</li>
+    <li><svg><use href="#wallet"/></svg>Wave et Orange Money</li>
+  </ul>
 </section>
 
 <section id="logements">
   <div class="wrap">
-    <div class="head rv">
-      <div><span class="eyebrow">Nos logements</span><h2>Choisissez <em>votre</em> espace</h2></div>
-      <p class="lead">Faites glisser les photos de chaque logement pour le découvrir.</p>
+    <div class="head">
+      <h2>Trois façons de séjourner</h2>
+      <p>14 logements meublés, du séjour d'une nuit à la mission d'un mois. Faites glisser les photos pour visiter chaque logement.</p>
     </div>
     <div class="units" id="units"></div>
   </div>
 </section>
 
-<section id="video">
+<section id="videos">
   <div class="wrap">
-    <div class="head rv">
-      <div><span class="eyebrow">Visite en vidéo</span><h2>Entrez <em>dans</em> la chambre</h2></div>
-      <p class="lead">Quelques secondes pour voir nos chambres climatisées comme si vous y étiez.</p>
+    <div class="head">
+      <h2>Visitez en vidéo</h2>
+      <p>Quelques secondes pour voir les chambres comme si vous étiez sur place.</p>
     </div>
-    <div class="vids rv" id="vids"></div>
+    <div class="vids" id="vids"></div>
   </div>
 </section>
 
-<section id="galerie">
+<section id="photos">
   <div class="wrap">
-    <div class="head rv">
-      <div><span class="eyebrow">Galerie</span><h2>Visitez <em>avant</em> d'arriver</h2></div>
-      <div class="filters" id="filters">
-        <button class="on" data-f="all">Tout</button>
-        <button data-f="chambre">Chambres</button>
-        <button data-f="salon">Salons &amp; cuisines</button>
-        <button data-f="bain">Salles de bain</button>
+    <div class="head">
+      <h2>Toutes les photos</h2>
+      <div class="filters" id="filters" role="group" aria-label="Filtrer les photos">
+        <button type="button" data-f="all" aria-pressed="true">Tout</button>
+        <button type="button" data-f="chambre" aria-pressed="false">Chambres</button>
+        <button type="button" data-f="duplex" aria-pressed="false">Duplex</button>
+        <button type="button" data-f="appart" aria-pressed="false">Appartement</button>
+        <button type="button" data-f="bain" aria-pressed="false">Salles de bain</button>
       </div>
     </div>
-    <div class="masonry rv" id="masonry"></div>
+    <div class="masonry" id="masonry"></div>
+    <div class="more"><button type="button" class="btn btn-ghost" id="moreBtn">Voir plus de photos</button></div>
   </div>
 </section>
 
 <section id="reserver">
   <div class="wrap book">
-    <div class="rv">
-      <span class="eyebrow">Réservation</span>
-      <h2>Réservez en <em>deux minutes</em></h2>
-      <p class="lead">Pas de compte, pas de paiement en ligne. Envoyez votre demande, nous vous confirmons la disponibilité sur WhatsApp.</p>
+    <div>
+      <h2>Réserver en trois étapes</h2>
+      <p class="lead">Pas de compte à créer ni de paiement en ligne. Vous envoyez votre demande, la gérante vous confirme la disponibilité.</p>
       <ol class="steps">
-        <li><div><h4>Indiquez vos dates</h4><p>Arrivée, départ, logement souhaité et nombre de personnes.</p></div></li>
-        <li><div><h4>Envoyez sur WhatsApp</h4><p>Votre message est rédigé automatiquement, il suffit d'appuyer sur « Envoyer ».</p></div></li>
-        <li><div><h4>Recevez la confirmation</h4><p>La gérante vous répond et valide votre séjour.</p></div></li>
+        <li><div><b>Indiquez vos dates</b><span>Arrivée, départ, logement souhaité et nombre de personnes.</span></div></li>
+        <li><div><b>Envoyez sur WhatsApp</b><span>Le message est déjà rédigé, il suffit d'appuyer sur « Envoyer ».</span></div></li>
+        <li><div><b>Recevez la confirmation</b><span>La gérante vous répond et valide votre séjour.</span></div></li>
       </ol>
-      <div class="pay"><span class="hl">Wave</span><span class="hl">Orange Money</span><span>Espèces</span><span>Virement</span><span>Chèque</span></div>
+      <div class="pay">
+        <p>Paiement accepté</p>
+        <ul><li>Wave</li><li>Orange Money</li><li>Espèces</li><li>Virement</li><li>Chèque</li></ul>
+      </div>
     </div>
-    <form class="card rv d1" id="bookForm" novalidate>
-      <h3>Demande de réservation</h3>
-      <p>Réponse rapide pendant la journée.</p>
+    <form class="card" id="bookForm" novalidate>
+      <h3>Votre demande</h3>
       <div class="field"><label for="f-nom">Nom complet</label><input id="f-nom" autocomplete="name" placeholder="Ex. Fatou Diatta"></div>
       <div class="row">
         <div class="field"><label for="f-arr">Arrivée</label><input type="date" id="f-arr"></div>
@@ -423,157 +370,172 @@ footer{background:var(--g9);color:rgba(255,255,255,.62);padding:56px 0 calc(100p
         <div class="field"><label for="f-type">Logement</label><select id="f-type"><option>Chambre climatisée</option><option>Chambre ventilée</option><option>Duplex</option><option>Appartement</option><option>Peu importe</option></select></div>
         <div class="field"><label for="f-pers">Personnes</label><select id="f-pers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5 ou plus</option></select></div>
       </div>
-      <div class="field"><label for="f-msg">Message <span style="text-transform:none;letter-spacing:0;font-weight:500;color:var(--muted)">(facultatif)</span></label><textarea id="f-msg" rows="2" placeholder="Heure d'arrivée, demande particulière…"></textarea></div>
-      <div class="summary" id="summary" hidden><span>Durée du séjour</span><b id="nights"></b></div>
-      <button class="btn btn-wa" type="submit"><svg><use href="#wa"/></svg>Envoyer ma demande sur WhatsApp</button>
-      <p class="note">Ou appelez-nous directement au <a href="tel:+221776711826" style="font-weight:700;color:var(--g7)">77 671 18 26</a></p>
+      <div class="field"><label for="f-msg">Message <span>(facultatif)</span></label><textarea id="f-msg" rows="2" placeholder="Heure d'arrivée, demande particulière…"></textarea></div>
+      <div class="summary" id="summary" hidden><span>Durée et estimation</span><b id="nights"></b></div>
+      <button class="btn btn-rose" type="submit"><svg><use href="#wa"/></svg>Envoyer ma demande sur WhatsApp</button>
+      <p class="call">Vous préférez appeler ? <a href="tel:+221776711826">77 671 18 26</a></p>
     </form>
   </div>
 </section>
 
 <section id="contact">
-  <div class="wrap">
-    <div class="contact">
-      <div class="c-card rv">
-        <span class="eyebrow">Nous trouver</span>
-        <h3>Salame Hôtel</h3>
-        <div class="c-line"><i><svg><use href="#pin"/></svg></i><div><small>Adresse</small><span>Quartier Santhiaba<br>Ziguinchor, Sénégal</span></div></div>
-        <div class="c-line"><i><svg><use href="#phone"/></svg></i><div><small>Téléphones</small><a href="tel:+221776711826">77 671 18 26</a> · <a href="tel:+221776592611">77 659 26 11</a></div></div>
-        <div class="c-line"><i><svg><use href="#clock"/></svg></i><div><small>Accueil</small><span>7j/7 · arrivée sur rendez-vous</span></div></div>
-        <div class="c-btns">
-          <a class="btn btn-wa wa-link" href="#"><svg><use href="#wa"/></svg>WhatsApp</a>
-          <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&query=12.5806%2C-16.2690" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Itinéraire</a>
-        </div>
+  <div class="wrap contact">
+    <div class="c-info">
+      <h2>Nous trouver</h2>
+      <ul class="c-list">
+        <li><svg><use href="#pin"/></svg><div><b>Adresse</b>Quartier Santhiaba, Ziguinchor, Sénégal</div></li>
+        <li><svg><use href="#phone"/></svg><div><b>Téléphone et WhatsApp</b><a href="tel:+221776711826">77 671 18 26</a> ou <a href="tel:+221776592611">77 659 26 11</a></div></li>
+        <li><svg><use href="#clock"/></svg><div><b>Accueil</b>Tous les jours, arrivée sur rendez-vous</div></li>
+      </ul>
+      <div class="c-btns">
+        <a class="btn btn-rose wa-link" href="https://wa.me/221776711826"><svg><use href="#wa"/></svg>Écrire sur WhatsApp</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=12.5806%2C-16.2690" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Itinéraire</a>
       </div>
-      <div class="map rv d1"><iframe title="Carte : Santhiaba, Ziguinchor" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=12.5806,-16.2690&z=16&output=embed"></iframe></div>
     </div>
+    <div class="map"><iframe title="Carte du quartier Santhiaba, Ziguinchor" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=12.5806,-16.2690&amp;z=16&amp;output=embed"></iframe></div>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="wrap">
     <div class="f-top">
-      <div>
-        <a href="#" class="brand"><img src="logo.svg" alt="" width="42" height="42"><span><b>Salame Hôtel</b><small>Ziguinchor</small></span></a>
-        <p>Chambres, duplex et appartement meublés au cœur de Santhiaba. Géré par le GIE SALAM.</p>
-      </div>
-      <div class="f-cols">
-        <div><h5>Explorer</h5><a href="#bienvenue">L'hôtel</a><a href="#logements">Logements</a><a href="#galerie">Galerie</a><a href="#reserver">Réserver</a></div>
-        <div><h5>Contact</h5><a href="tel:+221776711826">77 671 18 26</a><a href="tel:+221776592611">77 659 26 11</a><a href="#" class="wa-link">WhatsApp</a></div>
-      </div>
+      <a href="#" class="brand"><img src="logo.svg" alt="" width="40" height="40"><b>Salame Hôtel</b></a>
+      <nav aria-label="Liens du pied de page"><a href="#logements">Logements</a><a href="#videos">Vidéos</a><a href="#photos">Photos</a><a href="#reserver">Réserver</a><a href="#contact">Contact</a></nav>
     </div>
-    <div class="f-bot"><span>© <span id="yr"></span> Salame Hôtel · GIE SALAM</span><span>RC SN.ZGR.2021.C.1864 · NINEA 008958657</span></div>
+    <div class="f-bot"><span>© <span id="yr"></span> Salame Hôtel, GIE SALAM, Ziguinchor</span><span>RC SN.ZGR.2021.C.1864, NINEA 008958657</span></div>
   </div>
 </footer>
 
-<a href="#" class="fab wa-link" id="fab" aria-label="Écrire à Salame Hôtel sur WhatsApp"><svg><use href="#wa"/></svg></a>
+<a href="https://wa.me/221776711826" class="fab wa-link" id="fab" aria-label="Écrire à Salame Hôtel sur WhatsApp"><svg><use href="#wa"/></svg></a>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo agrandie">
-  <button class="x" aria-label="Fermer">×</button>
-  <button class="pv" aria-label="Photo précédente">‹</button>
+  <button class="x" type="button" aria-label="Fermer">×</button>
+  <button class="pv" type="button" aria-label="Photo précédente">‹</button>
   <img id="lb-img" alt="">
-  <button class="nx" aria-label="Photo suivante">›</button>
-  <p class="lb-cap" id="lb-cap"></p>
+  <button class="nx" type="button" aria-label="Photo suivante">›</button>
+  <p id="lb-cap"></p>
 </div>
 
 <script>
-const WA = "221776711826"; // WhatsApp de l'hôtel (77 671 18 26)
+const WA = "221776711826";
 const waUrl = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+const fcfa = n => n.toLocaleString('fr-FR').replace(/ | /g,' ') + ' F';
 
-/* ---------- Photos ---------- */
+/* Photos : [légende, catégorie] */
 const P = {
-  "chambre-bleue":["Chambre — lit double et couverture bleue","chambre"],
+  "chambre-fuchsia-1":["Chambre climatisée aux draps fuchsia","chambre"],
+  "chambre-fuchsia-2":["Chambre climatisée, coin bureau","chambre"],
+  "chambre-fuchsia-3":["Chambre climatisée, vue d'ensemble","chambre"],
+  "chambre-nuit-1":["Chambre climatisée, couverture bleue","chambre"],
+  "chambre-nuit-2":["Chambre climatisée, climatisation et TV","chambre"],
+  "chambre-nuit-3":["Chambre climatisée, tableaux d'art","chambre"],
+  "chambre-nuit-4":["Chambre climatisée, lit double","chambre"],
+  "chambre-nuit-5":["Chambre climatisée, vue de côté","chambre"],
+  "chambre-feuillage-1":["Chambre climatisée au décor fleuri","chambre"],
+  "chambre-feuillage-2":["Chambre climatisée, coin TV","chambre"],
+  "chambre-feuillage-3":["Chambre climatisée, vue d'ensemble","chambre"],
+  "chambre-feuillage-4":["Chambre climatisée, armoire et miroir","chambre"],
+  "chambre-bleue":["Chambre, lit double et couverture bleue","chambre"],
   "chambre-bleue-2":["Chambre avec armoire en bambou","chambre"],
-  "chambre-baobab":["Chambre — tableau baobab","chambre"],
-  "chambre-bois":["Chambre — tête de lit en bois","chambre"],
-  "salon-cuisine-rouge":["Salon et cuisine équipée","salon"],
-  "salon-cuisine-rouge-2":["Séjour et bar de cuisine","salon"],
-  "salon-cuisine-bleu":["Salon, canapé et cuisine","salon"],
-  "salon-canape":["Coin salon lumineux","salon"],
-  "cuisine-tv":["Cuisine ouverte et télévision","salon"],
-  "sejour-tv":["Séjour avec télévision","salon"],
-  "coin-bureau":["Coin bureau, TV et climatisation","chambre"],
+  "chambre-baobab":["Chambre au tableau baobab","chambre"],
+  "chambre-bois":["Chambre, tête de lit en bois","chambre"],
+  "coin-bureau":["Coin bureau avec TV et climatisation","chambre"],
+  "duplex-chambre-1":["Duplex, chambre sous plafond en bois","duplex"],
+  "duplex-chambre-2":["Duplex, chambre climatisée","duplex"],
+  "duplex-chambre-3":["Duplex, lit double","duplex"],
+  "duplex-salon-1":["Duplex, salon et coin cuisine","duplex"],
+  "duplex-salon-2":["Duplex, salon avec TV","duplex"],
+  "salon-cuisine-rouge":["Duplex, séjour et cuisine","duplex"],
+  "salon-cuisine-rouge-2":["Duplex, séjour et bar de cuisine","duplex"],
+  "salon-cuisine-bleu":["Appartement, salon et cuisine","appart"],
+  "salon-canape":["Appartement, coin salon","appart"],
+  "cuisine-tv":["Appartement, cuisine ouverte et TV","appart"],
+  "sejour-tv":["Appartement, séjour avec TV","appart"],
   "salle-de-bain":["Salle de bain privée avec douche","bain"],
-  "salle-de-bain-2":["Salle de bain carrelée","bain"],
-  "chambre-feuillage-1":["Chambre climatisée — décor fleuri","chambre"],
-  "chambre-feuillage-2":["Chambre climatisée — coin TV","chambre"],
-  "chambre-feuillage-3":["Chambre climatisée — vue d'ensemble","chambre"],
-  "chambre-feuillage-4":["Chambre climatisée — armoire et miroir","chambre"],
-  "chambre-fuchsia-1":["Chambre climatisée — draps fuchsia","chambre"],
-  "chambre-fuchsia-2":["Chambre climatisée — coin bureau","chambre"],
-  "chambre-fuchsia-3":["Chambre climatisée — vue d'ensemble","chambre"],
-  "chambre-nuit-1":["Chambre climatisée — couverture bleue","chambre"],
-  "chambre-nuit-2":["Chambre climatisée — climatisation et TV","chambre"],
-  "chambre-nuit-3":["Chambre climatisée — tableaux d'art","chambre"],
-  "chambre-nuit-4":["Chambre climatisée — lit double","chambre"],
-  "chambre-nuit-5":["Chambre climatisée — vue latérale","chambre"],
-  "duplex-chambre-1":["Duplex — chambre sous plafond en bois","chambre"],
-  "duplex-chambre-2":["Duplex — chambre climatisée","chambre"],
-  "duplex-chambre-3":["Duplex — lit double","chambre"],
-  "duplex-salon-1":["Duplex — salon et cuisine","salon"],
-  "duplex-salon-2":["Duplex — salon avec TV","salon"]
+  "salle-de-bain-2":["Salle de bain carrelée","bain"]
 };
-const order = ["chambre-fuchsia-1","duplex-salon-1","chambre-nuit-3","chambre-feuillage-1","duplex-chambre-1","salle-de-bain","chambre-nuit-1","salon-cuisine-bleu","chambre-fuchsia-3","duplex-salon-2","chambre-feuillage-3","chambre-nuit-4","duplex-chambre-2","salon-canape","chambre-bleue","chambre-fuchsia-2","chambre-feuillage-2","cuisine-tv","chambre-nuit-2","duplex-chambre-3","salle-de-bain-2","chambre-baobab","chambre-feuillage-4","salon-cuisine-rouge","chambre-nuit-5","chambre-bois","sejour-tv","coin-bureau","chambre-bleue-2","salon-cuisine-rouge-2"];
+const order = ["chambre-fuchsia-1","duplex-salon-1","chambre-nuit-3","salon-cuisine-bleu","chambre-feuillage-1","duplex-chambre-1","salle-de-bain","chambre-nuit-1","chambre-fuchsia-3","duplex-salon-2","salon-canape","chambre-feuillage-3","chambre-nuit-4","duplex-chambre-2","cuisine-tv","chambre-bleue","chambre-fuchsia-2","salle-de-bain-2","chambre-feuillage-2","sejour-tv","chambre-nuit-2","duplex-chambre-3","chambre-baobab","salon-cuisine-rouge","chambre-feuillage-4","chambre-nuit-5","chambre-bois","coin-bureau","chambre-bleue-2","salon-cuisine-rouge-2"];
 
-/* ---------- Logements ---------- */
+/* Logements : prix repris des Réglages de l'app de gestion */
 const UNITS = [
-  {name:"Chambre climatisée",tag:"9 chambres · rez & étage",cap:"1 à 2 pers.",type:"Chambre climatisée",price:"12 500 F",alt:"Chambre ventilée : 10 000 F",
-   text:"Lit double, climatisation, TV et salle de bain privée. Idéale pour un voyageur seul ou un couple.",
-   chips:["Climatisation","Lit double","TV","Salle de bain privée"],imgs:["chambre-fuchsia-1","chambre-nuit-3","chambre-feuillage-1","chambre-nuit-1","chambre-fuchsia-3","salle-de-bain"]},
-  {name:"Duplex",tag:"3 duplex",cap:"jusqu'à 4 pers.",type:"Duplex",price:"15 000 F",
-   text:"Chambre sous plafond en bois, salon et coin cuisine : l'espace d'un vrai chez-soi, parfait pour les familles.",
-   chips:["Salon","Coin cuisine","Climatisation","TV"],imgs:["duplex-salon-1","duplex-chambre-1","duplex-salon-2","duplex-chambre-2","duplex-chambre-3"]},
-  {name:"Appartement",tag:"1 appartement",cap:"jusqu'à 4 pers.",type:"Appartement",price:"30 000 F",
-   text:"Un logement complet et indépendant, pensé pour les longs séjours et les missions.",
-   chips:["Salon","Cuisine équipée","Coin repas","Indépendant"],imgs:["salon-cuisine-bleu","salon-canape","cuisine-tv","sejour-tv"]}
+  {name:"Chambre climatisée",type:"Chambre climatisée",keyLabel:"Chambres",keyNum:"1 à 9",color:"var(--rose)",cap:"9 chambres, au rez-de-chaussée et à l'étage, pour 1 à 2 personnes",
+   price:12500,alt:"Une chambre ventilée (n° 10) est aussi disponible à 10 000 F la nuit.",
+   text:"Une chambre calme et soignée, avec lit double et salle de bain privée. Idéale pour un voyageur seul ou un couple.",
+   feat:["Climatisation","Lit double","Télévision","Salle de bain privée"],
+   imgs:["chambre-fuchsia-1","chambre-nuit-3","chambre-feuillage-1","chambre-nuit-1","chambre-fuchsia-3","salle-de-bain"]},
+  {name:"Duplex",type:"Duplex",keyLabel:"Duplex",keyNum:"11 à 13",color:"var(--leaf)",cap:"3 duplex, jusqu'à 4 personnes",
+   price:15000,
+   text:"Une chambre sous plafond en bois, un salon et un coin cuisine : l'espace d'un vrai chez-soi, parfait pour les familles.",
+   feat:["Salon","Coin cuisine","Climatisation","Télévision"],
+   imgs:["duplex-chambre-1","duplex-salon-1","duplex-chambre-2","duplex-salon-2","duplex-chambre-3"]},
+  {name:"Appartement",type:"Appartement",keyLabel:"Appartement",keyNum:"14",color:"var(--ind-2)",cap:"1 appartement indépendant, jusqu'à 4 personnes",
+   price:30000,
+   text:"Un logement complet et indépendant, avec salon et cuisine équipée, pensé pour les longs séjours et les missions.",
+   feat:["Salon","Cuisine équipée","Coin repas","Indépendant"],
+   imgs:["salon-cuisine-bleu","salon-canape","cuisine-tv","sejour-tv"]}
 ];
-const unitsEl=document.getElementById('units');
-UNITS.forEach((u,ui)=>{
-  const el=document.createElement('article');el.className='unit rv'+(ui%2?' d1':'');
-  el.innerHTML=`<div class="car"><div class="car-track">${u.imgs.map(f=>`<img src="${f}.jpg" alt="${P[f][0]}" loading="lazy" data-f="${f}">`).join('')}</div>
-    <span class="tag">${u.tag}</span><span class="count">${u.imgs.length} photos</span>
-    <button class="arr l" aria-label="Photo précédente">‹</button><button class="arr r" aria-label="Photo suivante">›</button>
-    <div class="dots">${u.imgs.map((_,i)=>`<b class="${i?'':'on'}"></b>`).join('')}</div></div>
-    <div class="u-body"><div class="u-top"><h3>${u.name}</h3><span class="u-cap">${u.cap}</span></div><p>${u.text}</p>
-    <div class="chips">${u.chips.map(c=>`<span>${c}</span>`).join('')}</div>
-    <div class="u-foot"><div><small>Tarif / nuit</small><strong>${u.price}</strong>${u.alt?`<span class="alt">${u.alt}</span>`:""}</div>
-    <a href="#reserver" class="btn btn-wa" data-type="${u.type}"><svg><use href="#wa"/></svg>Réserver</a></div></div>`;
+const priceOf = t => ({"Chambre climatisée":12500,"Chambre ventilée":10000,"Duplex":15000,"Appartement":30000})[t];
+
+const unitsEl = document.getElementById('units');
+UNITS.forEach(u=>{
+  const el=document.createElement('article');el.className='unit';
+  el.innerHTML=`<div class="car">
+      <div class="car-track" tabindex="0" aria-label="Photos : ${u.name}">${u.imgs.map(f=>`<img src="${f}.jpg" alt="${P[f][0]}" loading="lazy" data-f="${f}">`).join('')}</div>
+      <div class="key" style="--c:${u.color}" aria-hidden="true"><small>${u.keyLabel}</small><b>${u.keyNum}</b></div>
+      <div class="car-ui"><div class="dots">${u.imgs.map((_,i)=>`<b class="${i?'':'on'}"></b>`).join('')}</div>
+        <div class="arrows"><button type="button" class="l" aria-label="Photo précédente">‹</button><button type="button" class="r" aria-label="Photo suivante">›</button></div></div>
+    </div>
+    <div class="u-info">
+      <h3>${u.name}</h3><p class="cap">${u.cap}</p><p class="txt">${u.text}</p>
+      <ul class="feat">${u.feat.map(c=>`<li>${c}</li>`).join('')}</ul>
+      <div class="price"><div><strong>${fcfa(u.price)}<span>la nuit</span></strong>${u.alt?`<span class="alt">${u.alt}</span>`:''}</div>
+        <a href="#reserver" class="btn btn-rose" data-type="${u.type}"><svg><use href="#wa"/></svg>Réserver</a></div>
+    </div>`;
   unitsEl.appendChild(el);
   const tr=el.querySelector('.car-track'),dots=el.querySelectorAll('.dots b');
   tr.addEventListener('scroll',()=>{const i=Math.round(tr.scrollLeft/tr.clientWidth);dots.forEach((d,k)=>d.classList.toggle('on',k===i))},{passive:true});
-  el.querySelector('.arr.l').onclick=()=>tr.scrollBy({left:-tr.clientWidth,behavior:'smooth'});
-  el.querySelector('.arr.r').onclick=()=>tr.scrollBy({left:tr.clientWidth,behavior:'smooth'});
+  el.querySelector('.arrows .l').onclick=()=>tr.scrollBy({left:-tr.clientWidth,behavior:'smooth'});
+  el.querySelector('.arrows .r').onclick=()=>tr.scrollBy({left:tr.clientWidth,behavior:'smooth'});
   tr.querySelectorAll('img').forEach(im=>im.onclick=()=>openLb(u.imgs,u.imgs.indexOf(im.dataset.f)));
 });
 
-/* ---------- Vidéos ---------- */
-const VIDS=[["visite-fuchsia","Chambre climatisée","Draps fuchsia"],["visite-nuit","Chambre climatisée","Couverture bleue"],["visite-feuillage","Chambre climatisée","Décor fleuri"],["visite-feuillage-2","Chambre climatisée","Décor fleuri, autre vue"]];
+/* Vidéos */
+const VIDS=[["visite-fuchsia","Chambre climatisée","Draps fuchsia"],["visite-nuit","Chambre climatisée","Couverture bleue"],["visite-feuillage","Chambre climatisée","Décor fleuri"],["visite-feuillage-2","Chambre climatisée","Décor fleuri, autre angle"]];
 const vidsEl=document.getElementById('vids');
 VIDS.forEach(([f,t,s])=>{const fig=document.createElement('figure');fig.className='vid';
-  fig.innerHTML=`<video src="${f}.mp4" poster="${f}.jpg" controls playsinline preload="none"></video><figcaption>${t}<span>${s}</span></figcaption>`;vidsEl.appendChild(fig)});
+  fig.innerHTML=`<video src="${f}.mp4" poster="${f}.jpg" controls playsinline preload="none" aria-label="Visite vidéo : ${t}, ${s.toLowerCase()}"></video><figcaption>${t}<span>${s}</span></figcaption>`;vidsEl.appendChild(fig)});
 vidsEl.addEventListener('play',e=>vidsEl.querySelectorAll('video').forEach(v=>v!==e.target&&v.pause()),true);
 
-/* ---------- Galerie ---------- */
-const mas=document.getElementById('masonry');
-order.forEach((f,i)=>{
-  const b=document.createElement('button');b.dataset.cat=P[f][1];b.setAttribute('aria-label','Agrandir : '+P[f][0]);
-  b.innerHTML=`<img src="${f}.jpg" alt="${P[f][0]}" loading="lazy"><span>${P[f][0]}</span>`;
-  b.onclick=()=>{const vis=order.filter(x=>filter==='all'||P[x][1]===filter);openLb(vis,vis.indexOf(f))};
+/* Galerie : 12 photos d'abord, le reste au clic */
+const mas=document.getElementById('masonry'),moreBtn=document.getElementById('moreBtn');
+let filter='all',expanded=false;
+order.forEach(f=>{
+  const b=document.createElement('button');b.type='button';b.dataset.f=f;b.dataset.cat=P[f][1];b.setAttribute('aria-label','Agrandir : '+P[f][0]);
+  b.innerHTML=`<img src="${f}.jpg" alt="${P[f][0]}" loading="lazy">`;
+  b.onclick=()=>{const vis=visible();openLb(vis,vis.indexOf(f))};
   mas.appendChild(b);
 });
-let filter='all';
+function matches(f){return filter==='all'||P[f][1]===filter}
+function visible(){return order.filter(matches)}
+function render(){
+  const vis=visible(),limit=expanded||filter!=='all'?Infinity:12;
+  mas.querySelectorAll('button').forEach(b=>{const i=vis.indexOf(b.dataset.f);b.hidden=i<0||i>=limit});
+  moreBtn.parentElement.hidden=filter!=='all'||expanded;
+}
+moreBtn.onclick=()=>{expanded=true;render()};
 document.getElementById('filters').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;
-  document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));
-  mas.querySelectorAll('button').forEach(x=>x.classList.toggle('hide',filter!=='all'&&x.dataset.cat!==filter));
+  document.querySelectorAll('#filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));render();
 });
+render();
 
-/* ---------- Lightbox ---------- */
+/* Visionneuse */
 const lb=document.getElementById('lb'),lbImg=document.getElementById('lb-img'),lbCap=document.getElementById('lb-cap');
-let set=[],cur=0;
-function show(i){cur=(i+set.length)%set.length;const f=set[cur];lbImg.src=f+'.jpg';lbImg.alt=P[f][0];lbCap.textContent=`${P[f][0]}  ·  ${cur+1}/${set.length}`}
-function openLb(s,i){set=s;show(i);lb.classList.add('open');document.body.style.overflow='hidden'}
-function closeLb(){lb.classList.remove('open');document.body.style.overflow=''}
+let set=[],cur=0,lastFocus=null;
+function show(i){cur=(i+set.length)%set.length;const f=set[cur];lbImg.src=f+'.jpg';lbImg.alt=P[f][0];lbCap.textContent=`${P[f][0]}, ${cur+1} sur ${set.length}`}
+function openLb(s,i){lastFocus=document.activeElement;set=s;show(i);lb.classList.add('open');document.body.style.overflow='hidden';lb.querySelector('.x').focus()}
+function closeLb(){lb.classList.remove('open');document.body.style.overflow='';lastFocus&&lastFocus.focus()}
 lb.querySelector('.x').onclick=closeLb;
 lb.querySelector('.pv').onclick=e=>{e.stopPropagation();show(cur-1)};
 lb.querySelector('.nx').onclick=e=>{e.stopPropagation();show(cur+1)};
@@ -582,50 +544,47 @@ addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key
 let tx=0;lb.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});
 lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)show(cur+(d<0?1:-1))});
 
-/* ---------- WhatsApp ---------- */
+/* WhatsApp */
 document.querySelectorAll('.wa-link').forEach(a=>{a.href=waUrl("Bonjour Salame Hôtel, je souhaite avoir des informations sur vos logements.");a.target='_blank';a.rel='noopener'});
 document.getElementById('yr').textContent=new Date().getFullYear();
 
-/* ---------- Dates ---------- */
+/* Dates */
 const iso=d=>{const z=new Date(d);z.setMinutes(z.getMinutes()-z.getTimezoneOffset());return z.toISOString().slice(0,10)};
 const today=iso(new Date());
 const fr=s=>new Date(s+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'});
 const nightsOf=(a,b)=>a&&b?Math.round((new Date(b)-new Date(a))/864e5):0;
 function pair(a,b){a.min=today;const f=()=>{if(a.value){const m=new Date(a.value+'T12:00');m.setDate(m.getDate()+1);b.min=iso(m);if(!b.value||b.value<=a.value)b.value=iso(m)}};a.addEventListener('change',f);return f}
 
-/* Recherche rapide (hero) → message direct */
+/* Recherche rapide */
 const qa=document.getElementById('q-arr'),qd=document.getElementById('q-dep');pair(qa,qd);
 document.getElementById('quick').addEventListener('submit',e=>{
   e.preventDefault();const t=document.getElementById('q-type').value;
   if(!qa.value){qa.focus();qa.showPicker&&qa.showPicker();return}
   const n=nightsOf(qa.value,qd.value);
-  window.open(waUrl(`Bonjour Salame Hôtel 👋\nAvez-vous un logement disponible ?\n\n• Logement : ${t}\n• Arrivée : ${fr(qa.value)}\n• Départ : ${fr(qd.value)} (${n} nuitée${n>1?'s':''})\n\nMerci !`),'_blank');
+  window.open(waUrl(`Bonjour Salame Hôtel,\navez-vous un logement disponible ?\n\n• Logement : ${t}\n• Arrivée : ${fr(qa.value)}\n• Départ : ${fr(qd.value)} (${n} nuitée${n>1?'s':''})\n\nMerci !`),'_blank');
 });
 
 /* Formulaire complet */
-const fa=document.getElementById('f-arr'),fd=document.getElementById('f-dep'),fn=document.getElementById('f-nom'),sum=document.getElementById('summary'),nEl=document.getElementById('nights');
+const fa=document.getElementById('f-arr'),fd=document.getElementById('f-dep'),fn=document.getElementById('f-nom'),ft=document.getElementById('f-type'),sum=document.getElementById('summary'),nEl=document.getElementById('nights');
 const syncF=pair(fa,fd);
-function upd(){const n=nightsOf(fa.value,fd.value);sum.hidden=n<1;nEl.textContent=`${n} nuitée${n>1?'s':''}`}
-fa.addEventListener('change',upd);fd.addEventListener('change',upd);
-document.querySelectorAll('[data-type]').forEach(b=>b.addEventListener('click',()=>{document.getElementById('f-type').value=b.dataset.type}));
+function upd(){const n=nightsOf(fa.value,fd.value);sum.hidden=n<1;if(n<1)return;const p=priceOf(ft.value);nEl.textContent=`${n} nuitée${n>1?'s':''}`+(p?`, environ ${fcfa(n*p)}`:'')}
+[fa,fd,ft].forEach(i=>i.addEventListener('change',upd));
+document.querySelectorAll('[data-type]').forEach(b=>b.addEventListener('click',()=>{ft.value=b.dataset.type;upd()}));
 [fn,fa,fd].forEach(i=>i.addEventListener('input',()=>i.classList.remove('err')));
 document.getElementById('bookForm').addEventListener('submit',e=>{
   e.preventDefault();
   const bad=[fn,fa,fd].find(i=>!i.value.trim());if(bad){bad.classList.add('err');bad.focus();return}
   const n=nightsOf(fa.value,fd.value);if(n<1){fd.classList.add('err');fd.focus();return}
   const msg=document.getElementById('f-msg').value.trim();
-  const t=`Bonjour Salame Hôtel 👋\nJe souhaite réserver :\n\n• Nom : ${fn.value.trim()}\n• Logement : ${document.getElementById('f-type').value}\n• Arrivée : ${fr(fa.value)}\n• Départ : ${fr(fd.value)} (${n} nuitée${n>1?'s':''})\n• Personnes : ${document.getElementById('f-pers').value}`+(msg?`\n• Message : ${msg}`:'')+`\n\nEst-ce disponible ? Merci !`;
+  const t=`Bonjour Salame Hôtel,\nje souhaite réserver :\n\n• Nom : ${fn.value.trim()}\n• Logement : ${ft.value}\n• Arrivée : ${fr(fa.value)}\n• Départ : ${fr(fd.value)} (${n} nuitée${n>1?'s':''})\n• Personnes : ${document.getElementById('f-pers').value}`+(msg?`\n• Message : ${msg}`:'')+`\n\nEst-ce disponible ? Merci !`;
   window.open(waUrl(t),'_blank');
 });
-/* Passer les dates de la recherche rapide vers le formulaire si on clique "Réserver" */
 document.querySelectorAll('a[href="#reserver"]').forEach(a=>a.addEventListener('click',()=>{if(qa.value&&!fa.value){fa.value=qa.value;syncF();if(qd.value)fd.value=qd.value;upd()}}));
 
-/* ---------- En-tête, bouton flottant, apparitions ---------- */
-const hd=document.getElementById('hd'),fab=document.getElementById('fab');
-const onS=()=>{hd.classList.toggle('solid',scrollY>30);fab.classList.toggle('show',scrollY>innerHeight*.6)};
-addEventListener('scroll',onS,{passive:true});onS();
-const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+/* En-tête et bouton flottant */
+const hd=document.getElementById('hd'),fab=document.getElementById('fab'),hero=document.querySelector('.hero');
+const onS=()=>{hd.classList.toggle('solid',scrollY>hero.offsetHeight-80);fab.classList.toggle('show',scrollY>innerHeight*.7)};
+addEventListener('scroll',onS,{passive:true});addEventListener('resize',onS);onS();
 </script>
 </body>
 </html>
